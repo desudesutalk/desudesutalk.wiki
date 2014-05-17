@@ -21,7 +21,7 @@ To use this script, you need to choose a password and number (remember them and 
 
 ![Identicon](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/login_identicon.png)
 
-Login process is really a generation of [RSA](http://ru.wikipedia.org/wiki/RSA) keys. Under identicon you will see hash of you **public** key. Actually this operation should be done once. After this your keys will be stored in userscript plugin of your browser
+Login process is really a generation of [RSA](http://ru.wikipedia.org/wiki/RSA) keys. Under identicon you will see hash of you **public** key. Actually this operation should be done only once. After this your keys will be stored in userscript plugin of your browser
 
 Now switch back to "Messages" tab.
 
@@ -39,7 +39,7 @@ Now switch to "Contacts" tab
 
 ![Контакты](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/contacts.png)
 
-Here you can delete contact you don't need any more. You also can disable contacts. this is just as deleting, but you continue see this contact names (strike through). Useful if you want to remember someone you do not like. And last one: groups. Contacts can be in multiple groups, just separate them with semicolon `;`. When you write message you can select group of contacts who will be able read your message. 
+Here you can delete contact you don't need any more. You also can disable contacts. This is just as deleting, but you continue see this contact names (strike through). Useful if you want to remember someone you do not like. And last one: groups. Contacts can be in multiple groups, just separate them with semicolon `;`. When you write message you can select group of contacts who will be able read your message. 
 
 And now about "who can read what" and what "**NOT FOR YOU! CAN'T BE DECODED!**" means. When you add someone as contact, you add his **public** key to your address book. When you send message it is encrypted with random AES key. And then this key is encrypted with RSA for each of your contacts (or for selected group only) except disabled ones.
 
