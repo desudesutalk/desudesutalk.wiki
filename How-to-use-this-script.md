@@ -7,7 +7,16 @@ This script should work on 4chan without any other extensions or userscripts. It
 
 Also, script can work on other imageboards what is based on KusabaX or Tinyboard. But in this case you also need [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools)
 
-### How to use script
+### Quick howto
+1. Login (choose a pass and magic number)
+2. Write reply, select image
+3. Open quick reply / reply form
+4. Fill in captcha
+5. On DDT click crypt and reply
+6. Collect others keys by clicking `[ADD]` on their messages
+
+
+### How to use script (extended version)
 
 After installing this script, open any thread (or refresh if you have one open). In the right bottom you will see this icon
 
