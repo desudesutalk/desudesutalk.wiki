@@ -34,6 +34,10 @@ To use the script, you need to choose a password and number (remember them and k
 
 Login process is really [RSA](http://en.wikipedia.org/wiki/RSA) key generation. Under the identicon, you will see a hash of your **public** key. Actually this operation should be done only once. After this your keys will be stored in the userscript plugin of your browser.
 
+Another thing here is **Steg password**. DesuDesuTalk uses [F5 Steganography](https://code.google.com/p/f5-steganography/) to hide messages in images. And this password is used by algorithm. To be able to detect and read DDT messages you should know Steg password used in thread. By default it is set to "desu".
+
+Change it if you really want to hide from others.
+
 Now switch back to "Messages" tab.
 
 ![Main UI](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/interface_unknowns.png)
@@ -83,6 +87,5 @@ And last ones are "crypt and send" button and "message preview" link. First one 
 Also: if you need to enter captcha, or if you want to add some regular text to your post, you should enter all this in quick reply form of 4chan. After that, press "crypt and send" - your regular post will be sent with encrypted image.
 
 **That's all, folks!**
-
 
 
