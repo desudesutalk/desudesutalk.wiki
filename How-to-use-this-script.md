@@ -1,11 +1,7 @@
-***
-# From 2014.05.24 script is not working on 4chan.
-# Images are cleaned up server side, so nothing can be posted.
-***
-
-
 ### Installation
 For this script you need Google Chrome with [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo), Firefox with [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) or vintage Opera with [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/)
+
+**NOTE:** Steg algorithm will eat a lot of CPU. So Chrome or Firefox 30+ is recomended for good speed.
 
 If your browser meet these requirements, then just [click this link](https://github.com/desudesutalk/desudesutalk/raw/master/ddt.user.js), and script will be automatically installed.
 
