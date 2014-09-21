@@ -6,6 +6,6 @@ Script discussion and testing::
 None
 
 ***
-You also can try to contact me with BitMessage.
+You also can try to contact me with [BitMessage](https://bitmessage.org/wiki/Main_Page).
 
 My address: `BM-2cVywG7PiiEoBtu4GJfU1tS1PX2HKwakz9`
