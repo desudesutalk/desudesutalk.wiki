@@ -7,4 +7,5 @@ None
 
 ***
 You also can try to contact me with BitMessage.
+
 My address: `BM-2cVywG7PiiEoBtu4GJfU1tS1PX2HKwakz9`
