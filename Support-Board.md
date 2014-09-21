@@ -4,3 +4,6 @@ Script discussion and testing::
 
 ### Additional boards and threads
 None
+
+***
+You also can try to contact me with BitMessage adress `BM-2cVywG7PiiEoBtu4GJfU1tS1PX2HKwakz9`
