@@ -6,4 +6,5 @@ Script discussion and testing::
 None
 
 ***
-You also can try to contact me with BitMessage adress `BM-2cVywG7PiiEoBtu4GJfU1tS1PX2HKwakz9`
+You also can try to contact me with BitMessage.
+My address: `BM-2cVywG7PiiEoBtu4GJfU1tS1PX2HKwakz9`
