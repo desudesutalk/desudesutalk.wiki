@@ -64,8 +64,6 @@ Messages has `info` button. If you press it, you will see who can read this mess
 
 ![Message info](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/info_header.png)
 
-Note: `[get clean image]` - by clicking this you will download image **without** embedded message. Just for case when you want to save image, but doesn't want to save secret message in it.
-
 Now, after you log in and get some contacts it is time to write something so others will be able to add you (and thus make you able to read what they write)
 
 ![Posting form](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/post_form.png)
