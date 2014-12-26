@@ -1,4 +1,4 @@
-[Skipt to english version](#changes-in-version-04)
+[Skip to english version](#changes-in-version-04)
 # Изменения в версии 0.4
 1. RSA заменён на [ECC](http://en.wikipedia.org/wiki/Elliptic_curve_cryptography). Старые ключи перестанут работать. Старая пара пароль+число будут выдавать новый ключ (с новым айдентиконом).
 2. "Магическое число" заменено на "Соль". "Соль" может быть любой длинны и содержать не только цифры
