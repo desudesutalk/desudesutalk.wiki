@@ -1,5 +1,5 @@
 ### Installation
-For this script you need Google Chrome with [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo), Firefox with [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) or vintage Opera with [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/)
+For this script you need Google Chrome with [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or Firefox with [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/)
 
 **NOTE:** Steg algorithm will eat a lot of CPU. So Chrome or Firefox 30+ is recomended for good speed.
 
@@ -11,7 +11,7 @@ Also, the script can work on other imageboards, if based on KusabaX or Tinyboard
 
 ### Quick howto
 1. Login (choose a pass and magic number)
-2. Write reply, select image
+2. Write reply, select image, select to:"Broadcast"
 3. Open quick reply / reply form
 4. Fill in captcha
 5. On DDT click crypt and reply
@@ -28,19 +28,15 @@ Click on it and the script *window* will pop up. The script has three tabs, clic
 
 ![Log in](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/login_empty.png)
 
-To use the script, you need to choose a password and number (remember them and keep them secret). Enter password and number, click the button, and after some long and heavy math (browser may even become unresponsive), you will see your Identicon:
+To use the script, you need to choose a password and salt (remember them and keep them secret). Enter password and salt, click the button, and after some long and heavy math (browser may even become unresponsive), you will see your Identicon:
 
 ![Identicon](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/login_identicon.png)
 
-Login process is really [RSA](http://en.wikipedia.org/wiki/RSA) key generation. Under the identicon, you will see a hash of your **public** key. Actually this operation should be done only once. After this your keys will be stored in the userscript plugin of your browser.
-
-Another thing here is **Steg password**. DesuDesuTalk uses [F5 Steganography](https://code.google.com/p/f5-steganography/) to hide messages in images. And this password is used by algorithm. To be able to detect and read DDT messages you should know Steg password used in thread. By default it is set to "desu".
-
-Change it if you really want to hide from others.
+Login process is really [ECC](http://en.wikipedia.org/wiki/Elliptic_curve_cryptography) key generation. Under the identicon, you will see your **public** key. Actually this operation should be done only once. After this your keys will be stored in the userscript plugin of your browser.
 
 Now switch back to "Messages" tab.
 
-![Main UI](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/interface_unknowns.png)
+![Main UI](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/interface.png)
 
 At the bottom you can see:
 * "Write message" - this will bring up the post form, obviously. This will be described later. 
@@ -48,7 +44,19 @@ At the bottom you can see:
 * "autoscan" - this checkbox enables automatic scan of images loaded after thread update (without page refresh)
 * "check for new" - just a little helper to check thread for new posts.
 
-OK, in thread, press "Get old messages" button to scan already posted images. If any messsages exist they will be displayed in the script window (as on previous screenshot). In each message header you'll see poster's name as "Unknown" - because you don't have their keys in your contacts list - and a button, `[ADD]`. Press this button to add their keys to you contacts. Name them as you wish, later you will be able to rename them (or delete)
+OK, in thread, press "Get old messages" button to scan already posted images. If this is first time you use this script, you will see nothing. Exception: "broadcast" messages.
+
+![Broadcast](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/broadcast.png)
+
+This type of messages can be seen by every user of script.
+
+So if any messages what you can read ("broadcasted" or sent to you) exists they will be displayed in the script window. In each message header you'll see poster's name as "Unknown" - because you don't have their keys in your contacts list - and a button, `[ADD]`. Press this button to add their keys to you contacts. Name them as you wish, later you will be able to rename them (or delete).
+
+Also there is `info` button on each message where you can see list of addreses for which message was sent
+
+![info](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/info_header.png)
+
+Only this users can see and read this message. From here you also can add new contacts.
 
 Now switch to "Contacts" tab
 
@@ -56,15 +64,13 @@ Now switch to "Contacts" tab
 
 Here you can delete contacts you don't need any more. You also can disable contacts. This is basically deleting, but you continue to see their contact names (strike through). Useful if you want to remember someone you don't like. And finally, groups. Contacts can be in multiple groups, just separate them with a semicolon `;`. When you write a message you can select groups of contacts who will be able read your message. 
 
-And now about "who can read what" and what "**NOT FOR YOU! CAN'T BE DECODED!**" means. When you add someone as a contact, you add his **public** key to your address book. When you send message it is encrypted with random AES key,and then this key is encrypted with RSA for each of your contacts (or for selected group only) except disabled ones.
+Here you also can add public keys by hand. Paste public key in `Address` field and press `Add` - this key will be added to your contacts.
+
+And now about "who can read what": When you add someone as a contact, you add his **public** key to your address book. When you send message it is encrypted with random AES key, and then this key is encrypted with ECC for each of your contacts (or for selected group only) except disabled ones.
 
 Only contacts for whom AES key was encrypted and added to message will be able to read what you write.
 
-Messages has `info` button. If you press it, you will see who can read this message.
-
-![Message info](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/info_header.png)
-
-Now, after you log in and get some contacts it is time to write something so others will be able to add you (and thus make you able to read what they write)
+Now, after you log in and get some contacts it is time to write something so others will be able to add you (and thus make you able to read what they write). If you have no contacts then send "broadcast" - this message is visible for everyone and other will be able to add your key from this "broadcast".
 
 ![Posting form](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/post_form.png)
 
@@ -79,6 +85,12 @@ File selector. Click it and select image you want to use as message container. A
 There are several buttons for message formatting. This is plain and simple - select part of your text you want to make **bold**, *italic*, strike, `code like` or be in spoiler or ironic (yes, some people can't into irony if you don't mark it properly) with press one of the button. The `>` is for quoting, obviously.
 
 Text area is for message. Duh.
+
+There is also tow checkboxes what controls wisibility of your address and list of contacts mesage was sent to. If you enable both options, then message will be like this:
+
+![Инфо](https://github.com/desudesutalk/desudesutalk/raw/gh-pages/img/info_header_anon.png)
+
+With this options you can control what is visible to message recipients. 
 
 And last ones are "crypt and send" button and "message preview" link. First one will send your message to thread. And if you hover cursor over the link, you will see in popup how your formatting looks like.
 
