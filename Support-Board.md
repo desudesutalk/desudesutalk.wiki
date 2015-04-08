@@ -2,7 +2,6 @@
 
 
 ### Additional boards and threads
-#### [времянка на ычане](http://iichan.hk/s/res/168253.html)
 #### [8ch.net/ddt](https://8ch.net/ddt/) - dev talks
 #### [8ch.net/cryptos](https://8ch.net/cryptos/)
 
