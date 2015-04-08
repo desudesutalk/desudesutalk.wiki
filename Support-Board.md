@@ -1,6 +1,7 @@
 ### [8ch.net/ddt](https://8ch.net/ddt/) - dev talks
 
 ### Additional boards and threads
+#### [времянка на ычане](http://iichan.hk/s/res/168253.html)
 #### [lainchan.org/layer](https://lainchan.org/layer/) - dedicated board
 #### [8ch.net/cryptos](https://8ch.net/cryptos/)
 
