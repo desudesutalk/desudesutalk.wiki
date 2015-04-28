@@ -2,8 +2,8 @@
 
 
 ### Additional boards and threads
-#### [8ch.net/ddt](https://8ch.net/ddt/) - dev talks
-#### [8ch.net/cryptos](https://8ch.net/cryptos/)
+#### ~~[8ch.net/ddt](https://8ch.net/ddt/) - dev talks~~
+#### ~~[8ch.net/cryptos](https://8ch.net/cryptos/)~~
 
 ***
 You also can try to contact me with [BitMessage](https://bitmessage.org/wiki/Main_Page).
