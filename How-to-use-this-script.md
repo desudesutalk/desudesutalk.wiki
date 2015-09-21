@@ -12,7 +12,7 @@ We also have **dedicated board** for this script on lainchan - **[lainchan.org/l
 Also, the script can work on other imageboards, if based on KusabaX or Tinyboard, but in that case you also need [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) userscript installed.
 
 ### Quick howto
-1. Login (choose a pass and magic number)
+1. Login (choose a pass and salt)
 2. Write reply, select image, select to:"Broadcast"
 3. Open quick reply / reply form
 4. Fill in captcha
