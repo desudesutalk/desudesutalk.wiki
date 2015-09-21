@@ -7,7 +7,7 @@ If your browser meet these requirements, then just [click this link](https://git
 
 This script should work on lainchan, 8chan and 4chan without any other extensions or userscripts. It also should work alongside with 4chanX extension.
 
-We also have board **deticated board** for this script on lainchan - **[lainchan.org/layer](https://lainchan.org/layer/)**. You can find me here if you want to ask something.
+We also have **deticated board** for this script on lainchan - **[lainchan.org/layer](https://lainchan.org/layer/)**. You can find me here if you want to ask something.
 
 Also, the script can work on other imageboards, if based on KusabaX or Tinyboard, but in that case you also need [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) userscript installed.
 
