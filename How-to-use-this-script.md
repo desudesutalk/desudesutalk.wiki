@@ -5,9 +5,11 @@ For this script you need Google Chrome with [Tampermonkey](https://chrome.google
 
 If your browser meet these requirements, then just [click this link](https://github.com/desudesutalk/desudesutalk/raw/master/ddt.user.js), and script will be automatically installed.
 
-This script should work on 8chan and 4chan without any other extensions or userscripts. It also should work alongside with 4chanX extension.
+This script should work on lainchan, 8chan and 4chan without any other extensions or userscripts. It also should work alongside with 4chanX extension.
 
-Also, the script can work on other imageboards, if based on KusabaX or Tinyboard, but in that case you also need [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools)
+We also have board **deticated board** for this script on lainchan - **[lainchan.org/layer](https://lainchan.org/layer/)**. You can find me here if you want to ask something.
+
+Also, the script can work on other imageboards, if based on KusabaX or Tinyboard, but in that case you also need [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) userscript installed.
 
 ### Quick howto
 1. Login (choose a pass and magic number)
